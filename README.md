@@ -296,17 +296,6 @@ Chat delivery uses the forwarding table. If the current node is not the destinat
 6. The routing state is eventually updated through propagated `ROUTE` messages after topology changes.
 7. The program should be terminated with `leave` or `exit` to allow graceful cleanup.
 
-## Suggested Test Checklist
-
-1. Start one node and join an empty ring.
-2. Add a second node and verify `show topology` on both nodes.
-3. Add more nodes and verify predecessor, successor, and second successor values.
-4. Create a chord and verify that routing and forwarding tables are updated.
-5. Send chat messages between non adjacent nodes.
-6. Remove a chord and verify that shortest paths are recomputed.
-7. Remove a node using `leave` and confirm that the ring remains connected.
-8. Test UDP timeout behaviour by using an unreachable registry address.
-
 ## License
 
 This project was developed for academic purposes. No license is specified.
